@@ -1,8 +1,22 @@
 # The Painter of Forgotten Worlds
 
-Erfan Sheikh Sajadieh · DG8002 – Digital Media Environments · Activity 8 Interactive Edition (built on Activities 6 and 7)
+Erfan Sheikh Sajadieh · DG8002 – Digital Media Environments · Activity 9 JavaScript Application Development (built on Activities 6, 7, and 8)
 
 A two-page fictional self-portrait: Erfan is a painter who can enter forgotten worlds through his canvases. The visual direction combines Persian architecture with a melancholic dark-fantasy atmosphere.
+
+## Activity 9 Quest Journal
+
+The homepage now includes the painter's quest journal. Add quests, mark them complete, reopen or remove them, and filter the list by status. Empty names are rejected, and feedback and completion counts appear on the page. The journal starts with two fictional example quests and resets on refresh.
+
+This feature applies Lesson 9's state and rendering approach. An array of objects tracks quest IDs, titles, and completion status, and `renderQuests()` rebuilds the list using `createElement`, `append`, and `replaceChildren`. Conditional logic handles validation, filters, and completion. Three meaningful event types drive the interface.
+
+| Event | Purpose |
+| --- | --- |
+| `submit` | Validate and add a quest without reloading |
+| `click` | Complete, reopen, or remove a quest |
+| `change` | Filter the displayed quests |
+
+The implementation is in `quests.js`, loaded with `defer` on the homepage. User-entered titles are inserted using `textContent`. AI assisted with this feature's implementation.
 
 ## Activity 8 Interactive Edition
 
@@ -34,6 +48,7 @@ The update uses a shared stylesheet, element, class, and ID selectors, Flexbox, 
 - `index.html`: introduction, origin story, three skills, and an illustrated section introducing Leo.
 - `classified.html`: three fun facts, an ordered survival guide, weaknesses, and future ambitions.
 - `style.css`: shared stylesheet for both pages, including responsive layouts.
+- `quests.js`: Activity 9 quest journal, application state, rendering, and events.
 - `script.js`: shared theme toggle and homepage visitor interactions.
 - `images/`: nine local JPG assets, converted from the supplied images for smaller downloads.
 
@@ -59,7 +74,7 @@ The HTML contains all the content and navigation. Removing the stylesheet leaves
 
 ## GitHub Pages and submission
 
-Activity 8 continues the same public repository used for Activities 6 and 7. For D2L, submit the [public GitHub repository](https://github.com/ErfanSheikhSajadieh/DG8002-Activity6-ErfanSheikhSajadieh) and the [published website](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/). The second page is available through [Classified Archive](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/classified.html).
+Activity 9 continues the same public repository used for Activities 6 and 7. For D2L, submit the [public GitHub repository](https://github.com/ErfanSheikhSajadieh/DG8002-Activity6-ErfanSheikhSajadieh) and the [published website](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/). The second page is available through [Classified Archive](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/classified.html).
 
 ## Activity 6 foundation
 

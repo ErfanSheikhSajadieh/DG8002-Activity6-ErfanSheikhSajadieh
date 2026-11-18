@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Meet Erfan, the Painter of Forgotten Worlds: an artist whose paintings open doors into lost Persian kingdoms.">
     <title>Erfan | The Painter of Forgotten Worlds</title>
-    <link rel="stylesheet" href="style.css?v=theme-icons">
+    <link rel="stylesheet" href="style.css?v=quest-journal">
     <script src="script.js?v=theme-icons" defer></script>
+    <script src="quests.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -120,6 +121,33 @@
             </div>
         </section>
 
+        <section class="section" id="quest-journal" aria-labelledby="quest-title" hidden>
+            <h2 id="quest-title">The painter's <em>quest journal.</em></h2>
+            <p>Plan your next journey. Add a quest, mark it complete, or remove it when your plans change.</p>
+            <div class="quest-desk">
+                <form id="quest-form" novalidate>
+                    <label for="quest-name">Your next quest</label>
+                    <div class="quest-entry">
+                        <input id="quest-name" name="quest" maxlength="120" required
+                            placeholder="Sketch a forgotten doorway" aria-describedby="quest-message">
+                        <button class="visitor-button" type="submit">Add quest</button>
+                    </div>
+                </form>
+                <p id="quest-message" role="status"></p>
+                <div class="quest-toolbar">
+                    <label for="quest-filter">Show quests</label>
+                    <select id="quest-filter">
+                        <option value="all">All quests</option>
+                        <option value="active">Active</option>
+                        <option value="completed">Completed</option>
+                    </select>
+                    <p id="quest-count" role="status"></p>
+                </div>
+                <ul id="quest-list" class="quest-list" aria-label="Your quests"></ul>
+                <p class="quest-session-note">Your journal stays here while this page is open. Refreshing starts a new journey.</p>
+            </div>
+        </section>
+
         <section class="closing" aria-labelledby="closing-title">
             <img src="images/garden.jpg" width="1920" height="822" alt="Cypress trees and a still pool wait beyond the broken arches of a forgotten Persian garden." loading="lazy">
             <div>
@@ -131,7 +159,7 @@
     </main>
 
     <footer class="site-footer">
-        <p>Erfan Sheikh Sajadieh <span>DG8002 · Activity 6</span></p>
+        <p>Erfan Sheikh Sajadieh <span>DG8002 · Activity 9</span></p>
         <p>A fictional self-portrait. A real love of making worlds.</p>
         <a href="classified.html">Classified Archive →</a>
     </footer>

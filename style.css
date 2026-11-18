@@ -322,3 +322,28 @@ body.light-theme {
     border-radius: 12px;
 }
 .light-theme .ornament img { filter: url("images/ornament-filter.svg#remove-black"); }
+
+/* Activity 9 quest journal */
+.quest-desk { padding: clamp(20px, 4vw, 38px); border: 1px solid var(--bronze); border-radius: 22px; background: var(--panel); }
+.quest-entry, .quest-toolbar, .quest-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.quest-entry { margin-top: 8px; }
+.quest-entry input, .quest-toolbar select {
+    border: 1px solid var(--bronze);
+    border-radius: 10px;
+    padding: 12px;
+    background: var(--ink);
+    color: var(--paper);
+    font: inherit;
+}
+.quest-entry input { flex: 1 1 220px; min-width: 0; }
+.quest-entry .visitor-button { margin: 0; }
+.quest-desk :focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.quest-desk [aria-invalid="true"] { border-width: 2px; }
+.quest-toolbar { margin: 24px 0; }
+.quest-toolbar p { margin: 0; }
+.quest-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.quest-card { padding: 18px; border: 1px solid var(--line); border-radius: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+.quest-title { flex: 1 1 200px; min-width: 0; overflow-wrap: anywhere; }
+.quest-card.is-completed .quest-title { text-decoration: line-through; color: var(--gold); }
+.quest-session-note { margin: 22px 0 0; font-size: .85rem; }
+#quest-message { margin: 12px 0 0; overflow-wrap: anywhere; }
