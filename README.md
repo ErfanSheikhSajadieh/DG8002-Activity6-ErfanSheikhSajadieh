@@ -1,8 +1,14 @@
 # The Painter of Forgotten Worlds
 
-Erfan Sheikh Sajadieh · DG8002 – Digital Media Environments · Activity 9 JavaScript Application Development (built on Activities 6, 7, and 8)
+Erfan Sheikh Sajadieh · DG8002 – Digital Media Environments · Activity 10 Connecting to the World (built on Activities 6–9)
 
 A two-page fictional self-portrait: Erfan is a painter who can enter forgotten worlds through his canvases. The visual direction combines Persian architecture with a melancholic dark-fantasy atmosphere.
+
+## Activity 10 Reading Room
+
+Open the [painter’s reading room](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/#reading-room) and select **Search books** to try the suggested search, **Persian painting**. You can also enter another title, author, or topic.
+
+`reading-room.js` uses `fetch()` with `async/await` to request books from the [Open Library Search API](https://openlibrary.org/dev/docs/api/search) at `https://openlibrary.org/search.json`. It parses the JSON and creates up to six result cards with a title, author, first publication year when available, and a link to the book record. Search results and loading, empty, and error messages update without reloading the page. AI assisted with the implementation.
 
 ## Activity 9 Quest Journal
 
@@ -49,12 +55,13 @@ The update uses a shared stylesheet, element, class, and ID selectors, Flexbox, 
 - `classified.html`: three fun facts, an ordered survival guide, weaknesses, and future ambitions.
 - `style.css`: shared stylesheet for both pages, including responsive layouts.
 - `quests.js`: Activity 9 quest journal, application state, rendering, and events.
+- `reading-room.js`: Activity 10 book search and result cards.
 - `script.js`: shared theme toggle and homepage visitor interactions.
 - `images/`: nine local JPG assets, converted from the supplied images for smaller downloads.
 
 ## Open locally
 
-Extract the complete ZIP first. Open `index.html` in a browser. Keep `classified.html`, `style.css`, `script.js`, and `images/` beside it. No installation, framework, account, or build command is needed.
+Extract the complete ZIP first. Open `index.html` in a browser. Keep `classified.html`, `style.css`, `script.js`, and `images/` beside it. Keep `quests.js` and `reading-room.js` in the same folder for the interactive features. Book search needs an internet connection. No installation, framework, account, or build command is needed.
 
 ## HTML concepts used
 
@@ -74,7 +81,7 @@ The HTML contains all the content and navigation. Removing the stylesheet leaves
 
 ## GitHub Pages and submission
 
-Activity 9 continues the same public repository used for Activities 6 and 7. For D2L, submit the [public GitHub repository](https://github.com/ErfanSheikhSajadieh/DG8002-Activity6-ErfanSheikhSajadieh) and the [published website](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/). The second page is available through [Classified Archive](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/classified.html).
+Activity 10 continues the same public repository used for the previous website activities. For D2L, submit the [public GitHub repository](https://github.com/ErfanSheikhSajadieh/DG8002-Activity6-ErfanSheikhSajadieh) and the [published website](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/). The second page is available through [Classified Archive](https://erfansheikhsajadieh.github.io/DG8002-Activity6-ErfanSheikhSajadieh/classified.html).
 
 ## Activity 6 foundation
 
@@ -113,7 +120,7 @@ I designed and painted the environmental illustrations and decorative artwork sp
 
 I used the course lectures and recordings while developing this assignment and contributed the visual direction and supplied illustrations. AI assisted with the website’s layout and logic, including the Activity 8 JavaScript implementation, and generated the fantasy portraits of me and Leo from real photographs.
 
-External links lead to The Metropolitan Museum of Art’s records for *The Lovers* and *Laila and Majnun*; no museum images are embedded.
+External links lead to The Metropolitan Museum of Art’s records for *The Lovers* and *Laila and Majnun*. The reading room displays Open Library book metadata.
 
 ## Verification performed
 

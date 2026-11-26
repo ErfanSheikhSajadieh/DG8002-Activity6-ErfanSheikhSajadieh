@@ -5,9 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Meet Erfan, the Painter of Forgotten Worlds: an artist whose paintings open doors into lost Persian kingdoms.">
     <title>Erfan | The Painter of Forgotten Worlds</title>
-    <link rel="stylesheet" href="style.css?v=quest-journal">
+    <link rel="stylesheet" href="style.css?v=reading-room">
     <script src="script.js?v=theme-icons" defer></script>
     <script src="quests.js" defer></script>
+    <script src="reading-room.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -16,6 +17,7 @@
         <nav aria-label="Main navigation">
             <a href="index.html" aria-current="page">The Painter</a>
             <a href="classified.html">Classified Archive <span aria-hidden="true">↗</span></a>
+            <a href="#reading-room">Reading Room</a>
             <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode" hidden>
                 <span class="theme-sun" aria-hidden="true">☀︎</span>
                 <span class="theme-moon" aria-hidden="true">☾</span>
@@ -148,6 +150,25 @@
             </div>
         </section>
 
+        <section class="section" id="reading-room" aria-labelledby="reading-room-title">
+            <p class="eyebrow">Activity 10 / Connecting to the World</p>
+            <h2 id="reading-room-title">The painter’s <em>reading room.</em></h2>
+            <p>Look up books on Persian painting, miniature illustration, or another art topic.</p>
+            <div class="visitor-panel">
+                <form id="book-search">
+                    <label for="book-query">Book title, author, or topic</label>
+                    <div class="book-search-controls">
+                        <input id="book-query" name="query" type="search" value="Persian painting" maxlength="100"
+                            required aria-describedby="book-status">
+                        <button class="visitor-button" type="submit">Search books</button>
+                    </div>
+                </form>
+                <p id="book-status" class="visitor-result" role="status">Press Search books to load results.</p>
+                <ul id="book-results" class="book-results"></ul>
+                <p class="book-source">Book data from <a href="https://openlibrary.org/">Open Library</a>.</p>
+            </div>
+        </section>
+
         <section class="closing" aria-labelledby="closing-title">
             <img src="images/garden.jpg" width="1920" height="822" alt="Cypress trees and a still pool wait beyond the broken arches of a forgotten Persian garden." loading="lazy">
             <div>
@@ -159,7 +180,7 @@
     </main>
 
     <footer class="site-footer">
-        <p>Erfan Sheikh Sajadieh <span>DG8002 · Activity 9</span></p>
+        <p>Erfan Sheikh Sajadieh <span>DG8002 · Activity 10</span></p>
         <p>A fictional self-portrait. A real love of making worlds.</p>
         <a href="classified.html">Classified Archive →</a>
     </footer>
